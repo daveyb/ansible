@@ -4,16 +4,16 @@ hashi_download_base_url: "https://releases.hashicorp.com"
 # Hashi now blocks scraping their DL page, so specifying name/version pairs  here
 tools:
   - name: terraform
-    version: 1.15.8
+    version: 1.17.3
   - name: packer
-    version: 1.16.0
+    version: 1.16.3
   - name: hcp
     version: 0.11.0
   - name: sentinel
-    version: 0.41.0
+    version: 0.41.1
   - name: nomad
-    version: 2.0.4
+    version: 2.1.1
   - name: vault
-    version: 2.0.3
+    version: 2.2.3
   - name: consul
-    version: 2.0.2
+    version: 2.1.1
