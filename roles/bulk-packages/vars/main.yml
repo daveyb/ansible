@@ -1,6 +1,6 @@
 ---
 flatpak_flathub_packages:
-- org.freedesktop.Platform/x86_64/23.08
+- org.freedesktop.Platform/x86_64/26.08
 - com.github.tchx84.Flatseal
 - com.calibre_ebook.calibre
 - org.chromium.Chromium

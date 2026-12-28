@@ -4,3 +4,17 @@
 
 - include_tasks: darwin.yml
   when: ansible_system == "Darwin"
+
+- name: Ensure ~/.local/bin exists for Proton Pass CLI
+  file:
+    path: "{{ ansible_env.HOME }}/.local/bin"
+    state: directory
+    mode: '0755'
+
+- name: Install Proton Pass CLI
+  shell: curl -fsSL https://proton.me/download/pass-cli/install.sh | bash
+  environment:
+    PROTON_PASS_CLI_INSTALL_DIR: "{{ ansible_env.HOME }}/.local/bin"
+    HOME: "{{ ansible_env.HOME }}"
+  args:
+    creates: "{{ ansible_env.HOME }}/.local/bin/pass-cli"

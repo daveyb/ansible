@@ -70,7 +70,7 @@
   git:
     repo: https://github.com/inkarkat/vim-ShowTrailingWhitespace
     dest: ~/.vim/bundle/vim-ShowTrailingWhitespace
-    version: 1.11
+    version: 1.12
 
 - name: clone vim-go to ~/.vim/bundle/
   git:
